@@ -1,0 +1,4 @@
+google-genai>=1.0
+mcp>=1.10,<2
+sounddevice>=0.4
+python-dotenv>=1.0
